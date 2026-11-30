@@ -114,7 +114,7 @@ services:
     mem_limit: 256m
 
   redis:
-    image: redis:8.10.2-alpine
+    image: redis:8.10.3-alpine
     profiles: [core]
     # noeviction: silently evicting feature history would corrupt features; a failed write
     # degrades the API visibly instead. Ephemeral by design (no persistence).
